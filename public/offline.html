@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Offline - Study Streak</title>
+<style>
+:root{color-scheme:light dark;--bg:#F7F5F2;--fg:#1D1B18;--mute:#5B564E;--acc:#F59E0B}
+@media (prefers-color-scheme:dark){:root{--bg:#0F0E0C;--fg:#F5F2EC;--mute:#B9B3A8}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:340px}
+h1{font-size:1.5rem;margin:0 0 8px}
+p{color:var(--mute);margin:0 0 24px;line-height:1.5}
+button{height:48px;padding:0 28px;border:0;border-radius:14px;background:linear-gradient(135deg,#F59E0B,#EA580C);color:#1C1205;font-weight:700;font-size:1rem}
+</style>
+</head>
+<body>
+<main>
+<h1>You are offline</h1>
+<p>Study Streak could not load this page. Your saved data is safe on this device. Check your connection and try again.</p>
+<button type="button" onclick="location.reload()">Try again</button>
+</main>
+</body>
+</html>

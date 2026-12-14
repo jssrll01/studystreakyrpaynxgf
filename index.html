@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-surface="neutral">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Study Streak</title>
+    <meta name="description" content="Study timer and streak tracker. Track study time, goals, streaks and achievements." />
+    <meta name="theme-color" content="#F7F5F2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F0E0C" media="(prefers-color-scheme: dark)" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Study Streak" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <script>
+      (function () {
+        try {
+          var s = JSON.parse(localStorage.getItem('studystreak.v1') || '{}').settings || {};
+          var t = s.theme || 'auto';
+          if (t === 'auto') {
+            t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          }
+          var d = document.documentElement;
+          d.setAttribute('data-theme', t);
+          d.setAttribute('data-surface', s.surface || 'neutral');
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+    <style>
+      html[data-theme="dark"],html[data-theme="dark"] body{background:#0F0E0C}
+      html[data-theme="light"],html[data-theme="light"] body{background:#F7F5F2}
+      body{margin:0}
+      .boot{min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center}
+      .boot-ring{width:44px;height:44px;border-radius:50%;border:4px solid rgba(245,158,11,.25);border-top-color:#F59E0B;animation:bootspin .8s linear infinite}
+      @keyframes bootspin{to{transform:rotate(360deg)}}
+    </style>
+  </head>
+  <body>
+    <div id="root"><div class="boot"><div class="boot-ring"></div></div></div>
+    <noscript>Study Streak needs JavaScript enabled.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

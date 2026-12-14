@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFC53D"/>
+      <stop offset="0.5" stop-color="#FF8A1F"/>
+      <stop offset="1" stop-color="#F2503C"/>
+    </linearGradient>
+    <linearGradient id="hl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="depth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.6" stop-color="#8A1A00" stop-opacity="0"/>
+      <stop offset="1" stop-color="#8A1A00" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="inner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF9A1F"/>
+      <stop offset="1" stop-color="#F2503C"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <path d="M0 116C0 52 52 0 116 0H396C460 0 512 52 512 116V218C400 262 112 262 0 218Z" fill="url(#hl)"/>
+  <rect width="512" height="512" rx="116" fill="url(#depth)"/>
+  <g id="art">
+    <circle cx="256" cy="276" r="148" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="28"/>
+    <circle cx="256" cy="276" r="148" fill="none" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-dasharray="669.5 260.4" transform="rotate(-90 256 276)"/>
+    <rect x="232" y="70" width="48" height="26" rx="10" fill="#FFFFFF"/>
+    <rect x="244" y="92" width="24" height="24" fill="#FFFFFF"/>
+    <path transform="translate(0 6)" fill="#7A1D00" fill-opacity="0.22" d="M256 200C262 232 308 258 308 306C308 338 285 358 256 358C227 358 204 338 204 306C204 282 218 268 228 254C230 270 238 280 246 282C238 252 244 222 256 200Z"/>
+    <path fill="#FFFFFF" d="M256 200C262 232 308 258 308 306C308 338 285 358 256 358C227 358 204 338 204 306C204 282 218 268 228 254C230 270 238 280 246 282C238 252 244 222 256 200Z"/>
+    <path fill="url(#inner)" d="M256 298C264 312 276 320 276 333C276 342 267 347 256 347C245 347 236 342 236 333C236 320 248 312 256 298Z"/>
+  </g>
+</svg>
